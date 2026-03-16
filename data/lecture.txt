@@ -1,0 +1,19 @@
+Retrieval Augmented Generation (RAG)
+
+RAG is a technique that improves large language models by allowing them
+to retrieve information from external knowledge sources.
+
+Production Do's for RAG:
+1. Use high quality embeddings
+2. Use hybrid search combining keyword and vector search
+3. Monitor retrieval accuracy
+4. Use proper chunking strategies
+
+Standard Retrieval vs ColPali:
+Standard retrieval uses dense vector similarity between query and documents.
+ColPali improves retrieval by using token-level interactions which improve
+ranking accuracy for complex queries.
+
+Hybrid Search:
+Hybrid search combines vector search with keyword search such as BM25.
+This improves recall and precision compared to vector-only search.
